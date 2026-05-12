@@ -125,7 +125,7 @@ Voice toggle is available; preference persists in localStorage.
 
 ## 🙏 致謝 Credits
 
-- 穴位介紹內容參考自 Threads `@titndoctor99` 的護眼操影片  
+- 穴位介紹內容感謝 Threads `@titndoctor99` 的護眼知識分享
 - 中醫穴位屬於公共傳統知識（Traditional Chinese Medicine, public domain）  
 - 頭部穴位圖為通用教學素材
 
