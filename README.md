@@ -6,6 +6,8 @@
 純前端、單檔 HTML、用瀏覽器打開就能跑，無需任何安裝。  
 Pure front-end, zero dependencies, zero build step — just open the HTML file.
 
+🔗 **線上版 / Live Demo**：<https://woodwindflute.github.io/eyes-care/>
+
 ---
 
 ## ✨ 特色 Features
@@ -29,7 +31,7 @@ Pure front-end, zero dependencies, zero build step — just open the HTML file.
 
 ## 🚀 開始使用 Quick Start
 
-1. 下載 `eyes-care.html`  
+1. 下載 `index.html`  
 2. 用瀏覽器打開（建議 Chrome / Edge / Safari）  
 3. 點 **🔔 開啟通知** 授權系統通知  
 4. **釘選分頁**（pin tab）或在瀏覽器「安裝為應用程式」讓它常駐  
@@ -39,9 +41,9 @@ Pure front-end, zero dependencies, zero build step — just open the HTML file.
 # 或從 GitHub clone
 git clone https://github.com/woodwindflute/eyes-care.git
 cd eyes-care
-start eyes-care.html      # Windows
-open  eyes-care.html      # macOS
-xdg-open eyes-care.html   # Linux
+start index.html      # Windows
+open  index.html      # macOS
+xdg-open index.html   # Linux
 ```
 
 > 💡 分頁需保持開啟才能準時跳通知，這是瀏覽器限制。  
@@ -105,7 +107,7 @@ Voice toggle is available; preference persists in localStorage.
 
 | 檔案 | 用途 |
 | --- | --- |
-| `eyes-care.html` | 主程式，所有 HTML / CSS / JS 與圖片都在這一個檔案 |
+| `index.html` | 主程式，所有 HTML / CSS / JS 與圖片都在這一個檔案 |
 | `682661.jpg` | 原始頭部穴位圖（教學素材） |
 | `682665.jpg` | 依功效著色後的版本（給 README 用） |
 | `mark_points.py` | 把原圖文字依顏色重新著色的 Python 腳本（Pillow） |
