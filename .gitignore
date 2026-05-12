@@ -1,0 +1,17 @@
+# Temporary inspection crops from image work
+_*.png
+_*.jpg
+_*.txt
+
+# Source article screenshot (third-party content; not redistributed)
+682662.jpg
+
+# Tooling internals
+.claude/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
