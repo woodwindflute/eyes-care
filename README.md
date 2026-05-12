@@ -109,8 +109,6 @@ Voice toggle is available; preference persists in localStorage.
 | --- | --- |
 | `index.html` | 主程式，所有 HTML / CSS / JS 與圖片都在這一個檔案 |
 | `682661.jpg` | 原始頭部穴位圖（教學素材） |
-| `682665.jpg` | 依功效著色後的版本（給 README 用） |
-| `mark_points.py` | 把原圖文字依顏色重新著色的 Python 腳本（Pillow） |
 
 ---
 
