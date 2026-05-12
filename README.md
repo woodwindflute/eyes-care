@@ -94,7 +94,7 @@ Voice toggle is available; preference persists in localStorage.
 
 ## ⚠ 按壓要點 Tips
 
-- 力道以**「酸脹」**為準，不是痛 / Aim for *sour-distending* sensation, not pain
+- 力道以**酸脹**為準，不是痛 / Aim for *sour-distending* sensation, not pain
 - **眼周**（睛明、四白、瞳子髎）要輕，避免壓到眼球 / Eye-zone points: be gentle
 - 配合**深呼吸**（吸 4 秒 / 吐 6 秒）效果更好 / Pair with deep breathing
 - 此工具**僅供保健參考**，非醫療診斷；眼疾患者請先諮詢醫師 / **Not medical advice** — consult a clinician for any eye condition
